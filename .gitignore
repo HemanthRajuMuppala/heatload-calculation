@@ -21,3 +21,12 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Local Netlify folder
+.netlify
+
+# Database files (should not be committed)
+*.db
+*.sqlite
+*.sqlite3
+server/heatload.db
